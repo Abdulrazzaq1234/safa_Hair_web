@@ -34,6 +34,7 @@
   const builderSelection = { color: builderOptions.colors[0], size: builderOptions.sizes[0], finish: builderOptions.finishes[0] };
   const state = { filter: 'all', sort: 'featured', cart: [], wishlist: [], preview: null, lastFocus: null };
   const FREE_SHIPPING = 45;
+  const WHATSAPP_NUMBER = '8618367595';
   const CART_KEY = 'safa-hair-bag-v1';
   const WISHLIST_KEY = 'safa-hair-wishlist-v1';
   const currency = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
@@ -41,6 +42,12 @@
   const byId = (id) => document.getElementById(id);
 
   const getProduct = (id) => products.find((item) => item.id === id);
+  const getWhatsAppLink = (message = '') => `https://wa.me/${WHATSAPP_NUMBER}${message ? `?text=${encodeURIComponent(message)}` : ''}`;
+  const getOrderMessage = () => {
+    const lines = state.cart.map((item) => `• ${item.quantity} × ${item.name}${item.meta ? ` (${item.meta})` : ''} — ${formatPrice(item.price * item.quantity)}`);
+    const subtotal = state.cart.reduce((total, item) => total + item.price * item.quantity, 0);
+    return ['Hi Safa Hair! I’d like to place an order:', ...lines, '', `Subtotal: ${formatPrice(subtotal)}`].join('\n');
+  };
   const readSaved = (key) => {
     try {
       const saved = JSON.parse(localStorage.getItem(key) || '[]');
@@ -300,6 +307,7 @@
       ? `You're ${formatPrice(remaining)} away from free shipping.`
       : 'Lovely! You’ve unlocked free shipping.';
     byId('shipping-meter').style.width = `${Math.min(100, (subtotal / FREE_SHIPPING) * 100)}%`;
+    byId('whatsapp-checkout').href = getWhatsAppLink(state.cart.length ? getOrderMessage() : 'Hi Safa Hair! I have a question about your bows.');
   }
 
   function addToCart(id, quantity = 1) {
@@ -556,6 +564,7 @@
       if (event.target === event.currentTarget || event.target.closest('.lightbox-close')) closeOverlay();
     });
     byId('checkout-button').addEventListener('click', () => notify('Checkout is a demo for now. Your bag is saved on this device.'));
+    document.querySelectorAll('[data-whatsapp]').forEach((link) => { link.href = getWhatsAppLink(link.dataset.whatsapp || ''); });
 
     byId('newsletter-form').addEventListener('submit', (event) => {
       event.preventDefault();

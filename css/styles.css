@@ -353,6 +353,8 @@ h2 em, h1 em { font-style: italic; color: var(--rose); }
 .cart-total strong { font-family: var(--font-display); font-weight: 500; font-size: 1.64rem; }
 .drawer-caption { margin-bottom: 15px; color: var(--muted); font-size: .67rem; }
 .drawer-footer .button { min-height: 48px; font-size: .86rem; }
+.button-whatsapp { margin-top: 10px; background: #e8f3ea; color: #1f6b3d; border-color: #c5e0cb; }
+.button-whatsapp:hover { background: #d8ecdc; transform: translateY(-2px); }
 
 /* Product preview */
 .lightbox { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 24px; background: rgba(37, 25, 30, .58); backdrop-filter: blur(7px); -webkit-backdrop-filter: blur(7px); opacity: 0; transition: opacity .23s; }
