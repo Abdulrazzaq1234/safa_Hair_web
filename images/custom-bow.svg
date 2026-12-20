@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="360" height="360" role="img" aria-label="The Safa Hair bow trimmed with detail, made to order">
+  <defs>
+    <linearGradient id="studio-a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d58193"/><stop offset="0.54" stop-color="#b9536c"/><stop offset="1" stop-color="#92344d"/></linearGradient>
+    <linearGradient id="studio-b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e2a0a6"/><stop offset="0.55" stop-color="#c86a80"/><stop offset="1" stop-color="#9f3d56"/></linearGradient>
+    <linearGradient id="studio-k" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd3be"/><stop offset="1" stop-color="#ce7d79"/></linearGradient>
+    <filter id="studio-s" x="-30%" y="-30%" width="170%" height="185%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#6c2e40" flood-opacity="0.23"/></filter>
+    <path id="studio-petal" d="M-20 5C-32-71-110-110-157-70C-200-31-173 42-108 60C-64 72-29 51-14 27Z"/>
+    <clipPath id="studio-l"><use href="#studio-petal" transform="translate(165 142) rotate(5)"/></clipPath>
+    <clipPath id="studio-r"><use href="#studio-petal" transform="translate(193 139) scale(-1) rotate(6)"/></clipPath>
+    <clipPath id="studio-tl"><path d="M169 179C142 226 111 262 91 326L117 314L139 347C152 300 181 242 198 190Z"/></clipPath>
+    <clipPath id="studio-tr"><path d="M207 183C234 223 260 262 290 318L262 306L250 343C234 297 206 243 186 190Z"/></clipPath>
+  </defs>
+  <ellipse cx="187" cy="326" rx="111" ry="10" fill="#7d5362" opacity="0.15"/>
+  <g filter="url(#studio-s)" stroke="#842e47" stroke-opacity="0.45" stroke-width="1.3" stroke-linejoin="round">
+    <path d="M169 179C142 226 111 262 91 326L117 314L139 347C152 300 181 242 198 190Z" fill="url(#studio-a)"/>
+    <path d="M207 183C234 223 260 262 290 318L262 306L250 343C234 297 206 243 186 190Z" fill="url(#studio-b)"/>
+    <g clip-path="url(#studio-tl)" fill="none" stroke-linecap="round"><path d="M183 192C163 233 137 279 118 320" stroke="#ffe0ce" stroke-width="7" opacity="0.4"/><path d="M161 196C141 231 118 275 105 308" stroke="#7c2d45" stroke-width="5" opacity="0.23"/></g>
+    <g clip-path="url(#studio-tr)" fill="none" stroke-linecap="round"><path d="M197 197C218 234 246 268 264 305" stroke="#ffe2d3" stroke-width="7" opacity="0.4"/><path d="M211 193C232 224 254 259 277 298" stroke="#8b304a" stroke-width="5" opacity="0.22"/></g>
+    <use href="#studio-petal" transform="translate(165 142) rotate(5)" fill="url(#studio-a)"/>
+    <use href="#studio-petal" transform="translate(193 139) scale(-1) rotate(6)" fill="url(#studio-b)"/>
+    <g clip-path="url(#studio-l)" fill="none" stroke-linecap="round"><path d="M147 145C117 121 84 107 58 83" stroke="#ffe0d0" stroke-width="9" opacity="0.43"/><path d="M147 165C113 157 84 147 56 123" stroke="#f7c5bd" stroke-width="4" opacity="0.35"/><path d="M147 178C117 199 83 186 51 173" stroke="#7e2d46" stroke-width="7" opacity="0.25"/></g>
+    <g clip-path="url(#studio-r)" fill="none" stroke-linecap="round"><path d="M209 141C239 119 274 103 306 79" stroke="#ffe3d4" stroke-width="9" opacity="0.46"/><path d="M211 161C244 151 279 141 308 118" stroke="#f7c9c2" stroke-width="4" opacity="0.32"/><path d="M213 174C242 189 271 179 305 161" stroke="#852b43" stroke-width="7" opacity="0.24"/></g>
+    <path d="M170 142C182 128 196 130 200 139C213 125 231 137 230 153C234 166 218 178 208 173C203 188 180 189 176 175C161 177 155 156 166 149Z" fill="url(#studio-k)"/>
+    <path d="M172 142C185 132 197 139 201 144C215 134 224 144 227 151" fill="none" stroke="#fff1d9" stroke-width="3.2" stroke-linecap="round" opacity="0.61"/>
+    <g fill="#ffe3be" stroke="#bf8665" stroke-width="1.4">
+      <circle cx="200" cy="148" r="8"/><circle cx="203" cy="146" r="2.2" fill="#fff8df" stroke="none"/>
+    </g>
+  </g>
+  <g fill="#f4cc9f"><path d="m304 57 6 18 18 6-18 6-6 18-6-18-18-6 18-6Z"/><path d="m63 62 3 9 9 3-9 3-3 9-3-9-9-3 9-3Z"/><path d="m308 247 3 9 9 3-9 3-3 9-3-9-9-3 9-3Z"/></g>
+  <g fill="none" stroke="#c06d7d" stroke-width="2.3" stroke-linecap="round" opacity="0.64"><path d="M66 153c-13-7-20-18-20-29M74 191c-15 2-27-5-32-15M308 198c13-3 19-12 23-22"/></g>
+</svg>

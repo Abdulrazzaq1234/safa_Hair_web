@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360" width="420" height="360" role="img" aria-label="Cream hair bow trimmed with pearls">
+  <defs>
+    <linearGradient id="pearl-a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff9ec"/><stop offset="0.5" stop-color="#f0ddcb"/><stop offset="1" stop-color="#cbb3a4"/></linearGradient>
+    <linearGradient id="pearl-b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffcf3"/><stop offset="0.55" stop-color="#f4e4d4"/><stop offset="1" stop-color="#d6c0b0"/></linearGradient>
+    <linearGradient id="pearl-k" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffef4"/><stop offset="1" stop-color="#d2b8a8"/></linearGradient>
+    <radialGradient id="pearl-g" cx="0.32" cy="0.28" r="0.7"><stop stop-color="#fffdf3"/><stop offset="0.45" stop-color="#f4e8db"/><stop offset="1" stop-color="#bca89e"/></radialGradient>
+    <filter id="pearl-s" x="-30%" y="-30%" width="170%" height="180%"><feDropShadow dx="0" dy="9" stdDeviation="8" flood-color="#80645d" flood-opacity="0.22"/></filter>
+    <path id="pearl-p" d="M-19 5C-33-77-111-105-144-65C-179-26-148 46-91 56C-59 61-27 44-14 23Z"/>
+    <clipPath id="pearl-l"><use href="#pearl-p" transform="translate(194 153) rotate(7)"/></clipPath>
+    <clipPath id="pearl-r"><use href="#pearl-p" transform="translate(226 146) scale(-1) rotate(5)"/></clipPath>
+    <clipPath id="pearl-tl"><path d="M197 189C171 237 146 270 121 314L148 306L164 329C179 287 207 239 225 195Z"/></clipPath>
+    <clipPath id="pearl-tr"><path d="M237 188C263 227 292 255 318 299L292 291L277 324C267 280 239 233 219 196Z"/></clipPath>
+  </defs>
+  <ellipse cx="212" cy="320" rx="105" ry="9" fill="#84665f" opacity="0.13"/>
+  <g filter="url(#pearl-s)" stroke="#b29a8c" stroke-opacity="0.67" stroke-width="1.2" stroke-linejoin="round">
+    <path d="M197 189C171 237 146 270 121 314L148 306L164 329C179 287 207 239 225 195Z" fill="url(#pearl-a)"/>
+    <path d="M237 188C263 227 292 255 318 299L292 291L277 324C267 280 239 233 219 196Z" fill="url(#pearl-b)"/>
+    <g clip-path="url(#pearl-tl)" fill="none" stroke-linecap="round"><path d="M208 200C190 241 164 278 146 310" stroke="#fffef1" stroke-width="9" opacity="0.7"/><path d="M190 204C170 232 149 270 135 298" stroke="#b09b90" stroke-width="4" opacity="0.3"/></g>
+    <g clip-path="url(#pearl-tr)" fill="none" stroke-linecap="round"><path d="M227 200C248 231 275 265 294 293" stroke="#fffdf3" stroke-width="7" opacity="0.8"/><path d="M240 195C259 224 277 249 296 283" stroke="#bda899" stroke-width="4" opacity="0.3"/></g>
+    <use href="#pearl-p" transform="translate(194 153) rotate(7)" fill="url(#pearl-a)"/>
+    <use href="#pearl-p" transform="translate(226 146) scale(-1) rotate(5)" fill="url(#pearl-b)"/>
+    <g clip-path="url(#pearl-l)" fill="none" stroke-linecap="round"><path d="M179 156C147 130 114 117 85 94" stroke="#fffef2" stroke-width="9" opacity="0.7"/><path d="M177 169C145 170 109 158 78 137" stroke="#fffdf2" stroke-width="4" opacity="0.8"/><path d="M173 180C145 198 108 199 78 181" stroke="#b09a8d" stroke-width="6" opacity="0.25"/></g>
+    <g clip-path="url(#pearl-r)" fill="none" stroke-linecap="round"><path d="M243 146C276 122 311 103 333 82" stroke="#fffff4" stroke-width="9" opacity="0.8"/><path d="M242 165C276 156 309 143 339 124" stroke="#fffef2" stroke-width="4" opacity="0.8"/><path d="M243 178C271 197 301 191 330 171" stroke="#b3a092" stroke-width="6" opacity="0.25"/></g>
+    <path d="M198 149C203 134 222 132 230 141C241 131 255 141 252 154C262 166 246 180 236 176C230 191 209 188 205 177C190 177 185 161 193 154Z" fill="url(#pearl-k)"/>
+    <g fill="url(#pearl-g)" stroke="#ac978b" stroke-width="1.1">
+      <circle cx="143" cy="112" r="10"/><circle cx="122" cy="108" r="9"/><circle cx="101" cy="112" r="7"/><circle cx="156" cy="129" r="7"/>
+      <circle cx="282" cy="113" r="10"/><circle cx="303" cy="108" r="9"/><circle cx="324" cy="112" r="7"/><circle cx="267" cy="129" r="7"/>
+      <circle cx="213" cy="161" r="8"/>
+    </g>
+    <g fill="#fffdf3" opacity="0.91"><circle cx="140" cy="109" r="2.5"/><circle cx="119" cy="105" r="2.4"/><circle cx="279" cy="110" r="2.6"/><circle cx="300" cy="105" r="2.3"/><circle cx="210" cy="158" r="2.1"/></g>
+  </g>
+  <g fill="#edc697"><path d="m82 237 4 10 10 4-10 4-4 10-4-10-10-4 10-4Z"/><path d="m341 214 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/></g>
+  <g fill="none" stroke="#c1a999" stroke-width="1.8" stroke-linecap="round" opacity="0.7"><path d="M101 267c-9 1-17-2-23-9M327 276c9 1 18-2 23-9"/></g>
+</svg>

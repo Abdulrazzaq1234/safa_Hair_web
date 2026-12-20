@@ -1,0 +1,17 @@
+# QA screenshots and scratch scripts
+.qa/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Logs and env
+*.log
+.env
+.env.*
+
+# Dependencies (if the project gains a package.json later)
+node_modules/

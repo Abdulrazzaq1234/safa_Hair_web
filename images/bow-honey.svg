@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360" width="420" height="360" role="img" aria-label="Honey yellow satin scrunchie">
+  <defs>
+    <linearGradient id="honey-a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe7b1"/><stop offset="0.48" stop-color="#ebc483"/><stop offset="1" stop-color="#c79858"/></linearGradient>
+    <linearGradient id="honey-b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffefbf"/><stop offset="0.55" stop-color="#f2d396"/><stop offset="1" stop-color="#d1a569"/></linearGradient>
+    <linearGradient id="honey-k" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff3ce"/><stop offset="1" stop-color="#d5aa6d"/></linearGradient>
+    <filter id="honey-s" x="-30%" y="-30%" width="170%" height="180%"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#6d4a28" flood-opacity="0.23"/></filter>
+  </defs>
+  <ellipse cx="214" cy="286" rx="144" ry="21" fill="#8e6938" opacity="0.15"/>
+  <g filter="url(#honey-s)" stroke="#b48b57" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M101 102c-35 5-54 37-34 63 18 23 37 31 33 53-5 28 21 44 45 26 17-14 31-19 54-13 30 6 49-22 37-49-8-19-2-34 11-51 15-24-5-48-31-39-27 9-42 12-65 5-16-4-35 3-50 5Z" fill="url(#honey-a)"/>
+    <path d="M102 115c-26 3-40 31-24 50 15 19 35 30 30 51-4 19 16 29 33 15 19-15 35-22 59-17 23 4 36-14 29-34-7-19 1-38 14-54 9-12-3-29-21-23-25 8-49 14-70 8-17-4-35 1-50 4Z" fill="url(#honey-b)"/>
+    <path d="M95 103c-13 4-22 11-26 23M87 187c7 15 16 27 10 42M190 218c24 5 42-3 57-16M237 102c-12 8-20 18-25 29M132 111c14-5 26-4 40 1" fill="none" stroke="#fff7de" stroke-width="3.3" stroke-linecap="round" opacity="0.68"/>
+    <path d="M68 150c-2 17 8 29 19 37M210 175c10 5 23-2 29-13M241 130c-4 9-7 17-7 25M91 224c11-5 24-7 36-3M113 148c8-9 20-12 33-11" fill="none" stroke="#bd955e" stroke-width="3.3" stroke-linecap="round" opacity="0.36"/>
+    <path d="M100 97c26-12 51-12 68-4 19 8 34 2 55-7 24-9 45 4 49 26-2 3-4 6-8 8-6-17-22-24-40-17-23 9-43 15-62 5-18-8-42-7-61 3-7 0-9-7-1-14Z" fill="url(#honey-k)" opacity="0.9"/>
+    <g fill="#fff5d8" opacity="0.89">
+      <path d="m180 109 4-7 4 7-4 6Z"/><path d="m199 112 4-7 4 7-4 6Z"/><path d="m181 124 4-7 4 7-4 6Z"/><path d="m200 127 4-7 4 7-4 6Z"/>
+      <circle cx="131" cy="133" r="3.5"/><circle cx="231" cy="97" r="3.5"/><circle cx="114" cy="191" r="3.5"/>
+    </g>
+    <g fill="none" stroke="#f9e6b7" stroke-width="2" stroke-linecap="round"><path d="M143 113c7 5 12 13 13 22M155 155c8-8 17-12 29-11M99 211c8-5 15-7 24-5"/></g>
+  </g>
+  <g fill="#d1a86c"><path d="m85 54 4 11 11 4-11 4-4 11-4-11-11-4 11-4Z"/><path d="m344 249 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/></g>
+  <g fill="#e5c28b"><circle cx="354" cy="95" r="4"/><circle cx="59" cy="276" r="3"/></g>
+</svg>

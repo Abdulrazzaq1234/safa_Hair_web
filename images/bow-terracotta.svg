@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360" width="420" height="360" role="img" aria-label="Terracotta velvet hair bow">
+  <defs>
+    <linearGradient id="terra-a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e2a184"/><stop offset="0.46" stop-color="#c77a5e"/><stop offset="1" stop-color="#9e5845"/></linearGradient>
+    <linearGradient id="terra-b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8ac8e"/><stop offset="0.6" stop-color="#cc8569"/><stop offset="1" stop-color="#aa644f"/></linearGradient>
+    <linearGradient id="terra-k" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3bf9e"/><stop offset="1" stop-color="#b66c54"/></linearGradient>
+    <radialGradient id="terra-v" cx="0.43" cy="0.38" r="0.8"><stop stop-color="#fff1d6" stop-opacity="0.24"/><stop offset="0.7" stop-color="#d3977b" stop-opacity="0"/><stop offset="1" stop-color="#7e4436" stop-opacity="0.23"/></radialGradient>
+    <filter id="terra-s" x="-30%" y="-30%" width="170%" height="185%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#6a3629" flood-opacity="0.26"/></filter>
+    <path id="terra-p" d="M-20 8C-42-78-110-107-156-73C-194-42-165 29-109 56C-69 74-31 56-14 25Z"/>
+    <clipPath id="terra-l"><use href="#terra-p" transform="translate(193 146) rotate(8)"/></clipPath>
+    <clipPath id="terra-r"><use href="#terra-p" transform="translate(225 142) scale(-1) rotate(5)"/></clipPath>
+    <clipPath id="terra-tl"><path d="M198 183C175 227 143 264 118 316L148 305L161 335C177 291 206 235 225 192Z"/></clipPath>
+    <clipPath id="terra-tr"><path d="M236 185C262 226 291 258 323 306L293 295L282 330C267 283 240 234 219 193Z"/></clipPath>
+  </defs>
+  <ellipse cx="212" cy="325" rx="110" ry="10" fill="#88583e" opacity="0.14"/>
+  <g filter="url(#terra-s)" stroke="#8f513e" stroke-opacity="0.47" stroke-width="1.2" stroke-linejoin="round">
+    <path d="M198 183C175 227 143 264 118 316L148 305L161 335C177 291 206 235 225 192Z" fill="url(#terra-a)"/>
+    <path d="M236 185C262 226 291 258 323 306L293 295L282 330C267 283 240 234 219 193Z" fill="url(#terra-b)"/>
+    <g clip-path="url(#terra-tl)" fill="none" stroke-linecap="round"><path d="M208 197C190 242 162 278 145 309" stroke="#ffe1bd" stroke-width="7" opacity="0.34"/><path d="M190 199C169 234 146 265 133 295" stroke="#834b39" stroke-width="5" opacity="0.25"/></g>
+    <g clip-path="url(#terra-tr)" fill="none" stroke-linecap="round"><path d="M228 198C252 233 275 265 301 299" stroke="#ffe1bd" stroke-width="7" opacity="0.31"/><path d="M241 193C265 228 287 252 305 283" stroke="#8e503b" stroke-width="5" opacity="0.23"/></g>
+    <use href="#terra-p" transform="translate(193 146) rotate(8)" fill="url(#terra-a)"/>
+    <use href="#terra-p" transform="translate(225 142) scale(-1) rotate(5)" fill="url(#terra-b)"/>
+    <g clip-path="url(#terra-l)" fill="none" stroke-linecap="round"><path d="M179 151C144 130 112 112 82 91" stroke="#ffe1bd" stroke-width="8" opacity="0.31"/><path d="M178 171C143 163 106 152 76 132" stroke="#f9c8a5" stroke-width="4" opacity="0.34"/><path d="M174 182C146 200 106 197 77 179" stroke="#7c4636" stroke-width="7" opacity="0.28"/></g>
+    <g clip-path="url(#terra-r)" fill="none" stroke-linecap="round"><path d="M242 148C278 124 307 106 338 86" stroke="#ffe2c0" stroke-width="8" opacity="0.34"/><path d="M241 166C276 155 310 144 342 123" stroke="#f6c5a1" stroke-width="4" opacity="0.32"/><path d="M243 181C271 197 305 189 333 170" stroke="#854a37" stroke-width="7" opacity="0.25"/></g>
+    <g clip-path="url(#terra-l)"><rect x="43" y="48" width="163" height="125" fill="url(#terra-v)"/></g>
+    <g clip-path="url(#terra-r)"><rect x="219" y="47" width="152" height="123" fill="url(#terra-v)"/></g>
+    <path d="M197 148C202 133 224 131 230 139C241 130 257 139 254 153C262 167 247 180 235 177C230 191 207 190 204 179C190 178 185 159 194 153Z" fill="url(#terra-k)"/>
+    <path d="M202 146C211 139 223 140 230 144M213 159C224 152 233 151 237 156" stroke="#ffeed2" stroke-width="2.3" stroke-linecap="round" fill="none" opacity="0.66"/>
+  </g>
+  <g fill="#f4cba2"><path d="m80 241 4 11 11 4-11 4-4 11-4-11-11-4 11-4Z"/><path d="m341 63 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/></g>
+  <g fill="#d49276"><circle cx="335" cy="270" r="4"/><circle cx="93" cy="285" r="3"/></g>
+</svg>

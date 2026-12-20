@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 650" width="650" height="650" role="img" aria-label="A hand-tied dusty rose satin hair bow">
+  <defs>
+    <linearGradient id="silk" x1="0" y1="0" x2="0.9" y2="1">
+      <stop stop-color="#df8896"/><stop offset="0.35" stop-color="#bc5068"/><stop offset="0.68" stop-color="#a03851"/><stop offset="1" stop-color="#8b2b45"/>
+    </linearGradient>
+    <linearGradient id="silk-light" x1="0" y1="0" x2="0.75" y2="1">
+      <stop stop-color="#efb0b5"/><stop offset="0.42" stop-color="#cd667b"/><stop offset="1" stop-color="#ad4259"/>
+    </linearGradient>
+    <linearGradient id="silk-deep" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ad4058"/><stop offset="0.55" stop-color="#933049"/><stop offset="1" stop-color="#722137"/>
+    </linearGradient>
+    <linearGradient id="knot" x1="0" y1="0" x2="0.7" y2="1">
+      <stop stop-color="#f7c6ba"/><stop offset="0.52" stop-color="#e7a294"/><stop offset="1" stop-color="#cb7b78"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="170%" height="185%">
+      <feDropShadow dx="0" dy="20" stdDeviation="19" flood-color="#6a2941" flood-opacity="0.22"/>
+    </filter>
+    <path id="petal" d="M-25 9C-43-112-147-178-204-113C-252-58-215 55-130 81C-83 96-42 73-19 36Z"/>
+    <clipPath id="loop-left"><use href="#petal" transform="translate(281 255) rotate(8) scale(1.14)"/></clipPath>
+    <clipPath id="loop-right"><use href="#petal" transform="translate(376 249) scale(-1.06 1.02) rotate(4)"/></clipPath>
+    <clipPath id="tail-left"><path d="M300 338C273 382 222 435 184 520L219 503L248 542C268 478 308 414 339 351Z"/></clipPath>
+    <clipPath id="tail-right"><path d="M362 333C390 383 449 424 491 486L450 478L436 524C415 464 365 409 332 352Z"/></clipPath>
+  </defs>
+  <ellipse cx="324" cy="576" rx="154" ry="19" fill="#8a4b60" opacity="0.16"/>
+  <g filter="url(#shadow)" stroke="#7b2840" stroke-opacity="0.42" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M300 338C273 382 222 435 184 520L219 503L248 542C268 478 308 414 339 351Z" fill="url(#silk-deep)"/>
+    <path d="M362 333C390 383 449 424 491 486L450 478L436 524C415 464 365 409 332 352Z" fill="url(#silk)"/>
+    <g clip-path="url(#tail-left)" fill="none" stroke-linecap="round">
+      <path d="M312 360C288 419 250 468 229 513" stroke="#e29a9e" stroke-width="11" opacity="0.26"/>
+      <path d="M333 362C309 417 274 480 248 532" stroke="#edb0ad" stroke-width="4" opacity="0.31"/>
+      <path d="M291 355C270 403 228 454 202 510" stroke="#6e233a" stroke-width="8" opacity="0.25"/>
+    </g>
+    <g clip-path="url(#tail-right)" fill="none" stroke-linecap="round">
+      <path d="M345 357C378 409 417 460 451 505" stroke="#e7a0a5" stroke-width="11" opacity="0.27"/>
+      <path d="M361 350C396 393 439 437 467 480" stroke="#f1b3b3" stroke-width="4" opacity="0.3"/>
+      <path d="M337 363C358 408 398 451 432 510" stroke="#6e233a" stroke-width="8" opacity="0.22"/>
+    </g>
+    <use href="#petal" transform="translate(281 255) rotate(8) scale(1.14)" fill="url(#silk)"/>
+    <use href="#petal" transform="translate(376 249) scale(-1.06 1.02) rotate(4)" fill="url(#silk-light)"/>
+    <g clip-path="url(#loop-left)" fill="none" stroke-linecap="round">
+      <path d="M262 263C215 243 164 215 121 170" stroke="#f1b5b5" stroke-width="12" opacity="0.3"/>
+      <path d="M262 282C213 289 161 277 102 249" stroke="#f1b5b5" stroke-width="5" opacity="0.3"/>
+      <path d="M254 295C206 326 144 322 91 294" stroke="#6d2038" stroke-width="12" opacity="0.23"/>
+      <path d="M230 301C190 309 149 304 118 286" stroke="#702139" stroke-width="3" opacity="0.19"/>
+      <path d="M254 238C203 198 148 173 103 172" stroke="#7e2b43" stroke-width="5" opacity="0.2"/>
+    </g>
+    <g clip-path="url(#loop-right)" fill="none" stroke-linecap="round">
+      <path d="M389 253C436 229 485 196 534 152" stroke="#f9c8bd" stroke-width="11" opacity="0.39"/>
+      <path d="M393 274C444 273 492 248 544 220" stroke="#fac9be" stroke-width="5" opacity="0.33"/>
+      <path d="M397 291C440 313 488 302 533 273" stroke="#852a43" stroke-width="13" opacity="0.2"/>
+      <path d="M420 297C458 305 491 293 519 276" stroke="#8e334a" stroke-width="3" opacity="0.2"/>
+      <path d="M402 235C446 194 490 168 539 152" stroke="#a43a53" stroke-width="5" opacity="0.2"/>
+    </g>
+    <path d="M297 239C299 225 318 218 332 224C348 212 371 223 367 242C376 257 362 281 348 285C347 300 330 310 314 303C297 303 286 281 295 266C283 256 284 246 297 239Z" fill="url(#knot)"/>
+    <path d="M304 240C314 230 327 231 336 236M333 249C348 241 356 246 357 254" fill="none" stroke="#fff0dd" stroke-width="3.5" stroke-linecap="round" opacity="0.49"/>
+    <path d="M305 283C312 292 326 294 338 286" fill="none" stroke="#a45262" stroke-width="3" stroke-linecap="round" opacity="0.42"/>
+  </g>
+  <g fill="none" stroke="#9f3850" stroke-width="2.6" stroke-linecap="round" opacity="0.64">
+    <path d="M116 372C99 375 81 366 70 354M83 367C71 369 62 360 54 352"/>
+    <path d="M537 360C550 365 567 359 577 348M565 361C574 361 584 353 589 346"/>
+  </g>
+  <g fill="#f7c9a6" opacity="0.86">
+    <path d="m493 75 6 19 19 6-19 6-6 19-6-19-19-6 19-6Z"/>
+    <path d="m139 407 3 10 10 3-10 3-3 10-3-10-10-3 10-3Z"/>
+    <circle cx="563" cy="123" r="4"/>
+    <circle cx="109" cy="456" r="4"/>
+  </g>
+</svg>

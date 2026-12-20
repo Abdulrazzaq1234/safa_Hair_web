@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360" width="420" height="360" role="img" aria-label="Blush satin hair bow with a delicate bow motif">
+  <defs>
+    <linearGradient id="blush-a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd1c1"/><stop offset="0.48" stop-color="#e9a699"/><stop offset="1" stop-color="#cb807d"/></linearGradient>
+    <linearGradient id="blush-b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe1d1"/><stop offset="0.55" stop-color="#eeb2a3"/><stop offset="1" stop-color="#d5908d"/></linearGradient>
+    <linearGradient id="blush-k" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff4e6"/><stop offset="1" stop-color="#dba498"/></linearGradient>
+    <filter id="blush-s" x="-30%" y="-30%" width="170%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#824756" flood-opacity="0.19"/></filter>
+    <path id="blush-p" d="M-18 5C-25-66-97-100-137-64C-169-34-149 40-84 54C-52 61-26 46-12 22Z"/>
+    <clipPath id="blush-l"><use href="#blush-p" transform="translate(197 150) rotate(10)"/></clipPath>
+    <clipPath id="blush-r"><use href="#blush-p" transform="translate(224 145) scale(-1) rotate(7)"/></clipPath>
+    <clipPath id="blush-tl"><path d="M194 184C172 228 142 263 113 311L141 301L158 326C176 286 205 236 226 193Z"/></clipPath>
+    <clipPath id="blush-tr"><path d="M237 187C255 224 294 252 319 302L291 294L276 325C263 282 238 236 218 195Z"/></clipPath>
+  </defs>
+  <ellipse cx="212" cy="319" rx="104" ry="10" fill="#8a4b60" opacity="0.12"/>
+  <g filter="url(#blush-s)" stroke="#b2787d" stroke-opacity="0.54" stroke-width="1.2" stroke-linejoin="round">
+    <path d="M194 184C172 228 142 263 113 311L141 301L158 326C176 286 205 236 226 193Z" fill="url(#blush-a)"/>
+    <path d="M237 187C255 224 294 252 319 302L291 294L276 325C263 282 238 236 218 195Z" fill="url(#blush-b)"/>
+    <g clip-path="url(#blush-tl)" fill="none" stroke-linecap="round"><path d="M204 197C186 238 158 277 145 305" stroke="#fff0de" stroke-width="8" opacity="0.5"/><path d="M191 199C170 232 143 266 129 294" stroke="#b57e82" stroke-width="4" opacity="0.24"/></g>
+    <g clip-path="url(#blush-tr)" fill="none" stroke-linecap="round"><path d="M227 198C248 229 269 255 296 292" stroke="#fff4e6" stroke-width="7" opacity="0.5"/><path d="M242 192C265 224 285 256 301 284" stroke="#bd8489" stroke-width="4" opacity="0.22"/></g>
+    <use href="#blush-p" transform="translate(197 150) rotate(10)" fill="url(#blush-a)"/>
+    <use href="#blush-p" transform="translate(224 145) scale(-1) rotate(7)" fill="url(#blush-b)"/>
+    <g clip-path="url(#blush-l)" fill="none" stroke-linecap="round"><path d="M183 151C152 127 121 113 96 89" stroke="#fff1df" stroke-width="9" opacity="0.46"/><path d="M182 170C148 163 112 152 84 132" stroke="#ffe4d2" stroke-width="4" opacity="0.4"/><path d="M179 180C150 196 117 199 80 181" stroke="#b67a82" stroke-width="6" opacity="0.22"/></g>
+    <g clip-path="url(#blush-r)" fill="none" stroke-linecap="round"><path d="M241 146C276 119 304 104 329 81" stroke="#fff4e5" stroke-width="8" opacity="0.45"/><path d="M240 165C276 154 310 144 339 124" stroke="#ffebd9" stroke-width="4" opacity="0.38"/><path d="M244 179C270 193 302 191 331 170" stroke="#b47a82" stroke-width="6" opacity="0.21"/></g>
+    <path d="M197 147C201 133 220 130 230 138C241 131 257 140 253 152C263 165 246 179 235 176C228 190 208 189 204 178C188 177 184 160 193 153C188 151 191 148 197 147Z" fill="url(#blush-k)"/>
+    <path d="M202 145C211 139 222 140 228 144M214 157C224 150 234 150 238 155" fill="none" stroke="#fff9ed" stroke-width="2.3" stroke-linecap="round" opacity="0.8"/>
+  </g>
+  <g fill="none" stroke="#cc9093" stroke-width="2.2" stroke-linecap="round"><path d="M210 222c-8-11-25-10-24 2 1 9 14 15 24 20 11-4 24-10 25-20 2-12-15-13-25-2Z"/></g>
+  <g fill="#f2c9a6"><path d="m77 61 4 11 11 4-11 4-4 11-4-11-11-4 11-4Z"/><path d="m335 252 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/></g>
+</svg>
